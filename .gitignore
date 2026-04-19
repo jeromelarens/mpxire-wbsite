@@ -1,0 +1,25 @@
+# Node modules
+node_modules/
+
+# Environment files
+.env
+backend/.env
+jk/.env
+
+# Build output
+/dist
+/jk/dist
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# MacOS
+.DS_Store
+
+# Optional lockfiles
+package-lock.json
+
+# Vite cache
+node_modules/.vite
